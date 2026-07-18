@@ -47,7 +47,7 @@
       </p>
       <div class="hero__cta reveal">
         <a href="#pilot" class="btn btn--primary">See the ask</a>
-        <a href="#demo" class="btn btn--ghost">Watch the demonstration</a>
+        <a href="#platform" class="btn btn--ghost">See how it works</a>
       </div>
 
       <dl class="hero__stats reveal">
@@ -152,6 +152,97 @@
         <p class="section__sub">Greater Chennai Police, with IIT-Madras and the Highways Department, have identified <strong>104 accident black spots</strong>. The corridors below recur across official data and reporting — concentrated, not scattered.</p>
       </header>
 
+      <figure class="geomap reveal" role="img" aria-label="Schematic map of Chennai. Accident black-spot corridors ring the west and south; the government emergency-department cluster sits central-east near the coast. Arterial corridors knot at Kathipara and funnel toward the same destination zone, so a small set of junctions carries an outsized share of every 108 journey.">
+        <svg viewBox="0 0 1000 660" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="gm-conv" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#24D17E" stop-opacity="0.30"/>
+              <stop offset="60%" stop-color="#24D17E" stop-opacity="0.10"/>
+              <stop offset="100%" stop-color="#24D17E" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="gm-sea" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#0b2b3a" stop-opacity="0"/>
+              <stop offset="100%" stop-color="#0e3b50" stop-opacity="0.9"/>
+            </linearGradient>
+          </defs>
+
+          <!-- coast / Bay of Bengal -->
+          <path d="M905,10 C925,90 885,150 905,225 C925,300 885,365 905,440 C925,515 885,585 905,650 L1000,650 L1000,10 Z" fill="url(#gm-sea)"/>
+          <text class="gm-sea-label" x="957" y="335" text-anchor="middle" transform="rotate(90 957 335)">BAY OF BENGAL</text>
+
+          <!-- convergence zone glow + boundary -->
+          <ellipse cx="692" cy="300" rx="122" ry="145" fill="url(#gm-conv)"/>
+          <ellipse cx="692" cy="300" rx="122" ry="145" fill="none" stroke="#24D17E" stroke-opacity="0.45" stroke-dasharray="5 6" stroke-width="1.4"/>
+          <text class="gm-zone" x="692" y="139" text-anchor="middle">GOVERNMENT ED CLUSTER</text>
+          <text class="gm-zone gm-zone--sub" x="692" y="157" text-anchor="middle">protocol destination of 108 trips</text>
+
+          <!-- ARTERIAL CORRIDORS (drawn under markers) -->
+          <g class="gm-roads">
+            <path d="M528,120 C420,150 348,222 340,312 C334,392 384,442 452,472"/>
+            <path d="M700,318 L452,472"/>
+            <path d="M452,472 C446,540 438,592 432,636"/>
+            <path d="M760,432 C795,502 812,582 820,644"/>
+            <path d="M612,244 L290,232"/>
+            <path d="M628,470 L512,588"/>
+          </g>
+
+          <!-- convergence arrows (funnel toward the ED cluster) -->
+          <g class="gm-flow">
+            <path d="M452,472 C520,430 560,392 592,352" marker-end="url(#gm-arrow)"/>
+            <path d="M812,560 C780,470 745,420 726,388" marker-end="url(#gm-arrow)"/>
+          </g>
+          <defs>
+            <marker id="gm-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 z" fill="#24D17E" fill-opacity="0.8"/>
+            </marker>
+          </defs>
+
+          <!-- road labels -->
+          <g class="gm-road-label">
+            <text x="150" y="322">IRR · KOYAMBEDU</text>
+            <text x="648" y="426">ANNA SALAI</text>
+            <text x="392" y="628" text-anchor="end">GST ROAD</text>
+            <text x="770" y="556" text-anchor="end">OMR</text>
+            <text x="298" y="214" text-anchor="start">POONAMALLEE HIGH RD</text>
+            <text x="556" y="566">VELACHERY–TAMBARAM</text>
+            <text x="560" y="108">MADHAVARAM · PADI</text>
+            <text x="300" y="486" text-anchor="end">KATHIPARA KNOT</text>
+          </g>
+
+          <!-- Government ED markers -->
+          <g class="gm-ed">
+            <g transform="translate(700,285)"><rect class="gm-ed-box" x="-9" y="-9" width="18" height="18" rx="4"/><path class="gm-ed-cross" d="M0,-5 V5 M-5,0 H5"/></g>
+            <g transform="translate(735,196)"><rect class="gm-ed-box" x="-9" y="-9" width="18" height="18" rx="4"/><path class="gm-ed-cross" d="M0,-5 V5 M-5,0 H5"/></g>
+            <g transform="translate(628,250)"><rect class="gm-ed-box" x="-9" y="-9" width="18" height="18" rx="4"/><path class="gm-ed-cross" d="M0,-5 V5 M-5,0 H5"/></g>
+            <g transform="translate(708,368)"><rect class="gm-ed-box" x="-9" y="-9" width="18" height="18" rx="4"/><path class="gm-ed-cross" d="M0,-5 V5 M-5,0 H5"/></g>
+            <g transform="translate(752,320)"><rect class="gm-ed-box" x="-9" y="-9" width="18" height="18" rx="4"/><path class="gm-ed-cross" d="M0,-5 V5 M-5,0 H5"/></g>
+            <g transform="translate(662,302)"><rect class="gm-ed-box" x="-9" y="-9" width="18" height="18" rx="4"/><path class="gm-ed-cross" d="M0,-5 V5 M-5,0 H5"/></g>
+            <g transform="translate(690,352)"><rect class="gm-ed-box" x="-9" y="-9" width="18" height="18" rx="4"/><path class="gm-ed-cross" d="M0,-5 V5 M-5,0 H5"/></g>
+          </g>
+
+          <!-- Accident black-spot markers -->
+          <g class="gm-spot">
+            <g transform="translate(340,312)"><circle class="gm-ring" r="17"/><circle class="gm-dot" r="11"/><text class="gm-num" y="4">1</text></g>
+            <g transform="translate(560,405)"><circle class="gm-ring" r="17"/><circle class="gm-dot" r="11"/><text class="gm-num" y="4">2</text></g>
+            <g transform="translate(452,472)"><circle class="gm-ring" r="17"/><circle class="gm-dot" r="11"/><text class="gm-num" y="4">3</text></g>
+            <g transform="translate(432,636)"><circle class="gm-ring" r="17"/><circle class="gm-dot" r="11"/><text class="gm-num" y="4">4</text></g>
+            <g transform="translate(820,600)"><circle class="gm-ring" r="17"/><circle class="gm-dot" r="11"/><text class="gm-num" y="4">5</text></g>
+            <g transform="translate(340,232)"><circle class="gm-ring" r="17"/><circle class="gm-dot" r="11"/><text class="gm-num" y="4">6</text></g>
+            <g transform="translate(528,120)"><circle class="gm-ring" r="17"/><circle class="gm-dot" r="11"/><text class="gm-num" y="4">7</text></g>
+            <g transform="translate(512,588)"><circle class="gm-ring" r="17"/><circle class="gm-dot" r="11"/><text class="gm-num" y="4">8</text></g>
+          </g>
+
+          <!-- legend -->
+          <g class="gm-legend" transform="translate(44,74)">
+            <g><circle class="gm-dot" cx="9" cy="0" r="8"/><text x="28" y="4">Accident black spot</text></g>
+            <g transform="translate(0,30)"><rect class="gm-ed-box" x="1" y="-9" width="17" height="17" rx="4"/><path class="gm-ed-cross" d="M9.5,-5.5 V4.5 M4.5,-0.5 H14.5"/><text x="28" y="4">Government ED · 108 destination</text></g>
+            <g transform="translate(0,60)"><line x1="0" y1="0" x2="26" y2="0" class="gm-legend-road"/><text x="36" y="4">Arterial corridor</text></g>
+            <g transform="translate(0,90)"><line x1="0" y1="0" x2="26" y2="0" class="gm-legend-flow" marker-end="url(#gm-arrow)"/><text x="42" y="4">Converges on cluster</text></g>
+          </g>
+        </svg>
+        <figcaption>Schematic — not to scale. The crash geography rings the edges; the destination cluster sits at the centre. Origins scatter, destinations concentrate — so a handful of junctions carries an outsized share of every emergency run.</figcaption>
+      </figure>
+
       <div class="blackspots">
         <article class="spot reveal"><span class="spot__rank">01</span><h3>Inner Ring Road — Koyambedu stretch</h3><p>The city's single deadliest documented location: a ~3.7 km section (Anna Nagar · Koyambedu · CMDA colony) accounted for roughly <strong>300 of ~1,000 road deaths over 18 months</strong>, where the IRR meets Poonamallee High Road by the CMBT terminus.</p></article>
         <article class="spot reveal"><span class="spot__rank">02</span><h3>Anna Salai (Mount Road)</h3><p>Second-most accidents of any city road — roughly one injury every <strong>1.13 days</strong>. Together with the IRR it accounts for about <strong>14% of all city accidents</strong>.</p></article>
@@ -221,30 +312,6 @@
           <p>One tap — <em>patient onboard</em> — opens a fresh corridor to a verified emergency department.</p>
         </li>
       </ol>
-    </div>
-  </section>
-
-  <!-- ============ DEMO / VIDEO ============ -->
-  <section class="section section--band" id="demo">
-    <div class="wrap demo">
-      <div class="demo__copy reveal">
-        <span class="section__kicker">Seeing is the source</span>
-        <h2 class="section__title">Every behaviour is demonstrable, live.</h2>
-        <p class="section__sub">In a supervised session we run a real dispatch on Chennai map data, watch a lamp turn green for the corridor — then cut the network in front of you and watch it <strong>fail to red</strong>. No claim on this page needs to be taken on trust.</p>
-        <ul class="ticklist">
-          <li>Full software live — dispatch, safety engine, corridors, both consoles</li>
-          <li>Junction signal module — working lamp prototype today</li>
-          <li>~40 automated safety tests, 10 Hz independent watchdog</li>
-        </ul>
-        <a href="#pilot" class="btn btn--primary">Request a supervised demonstration</a>
-      </div>
-      <figure class="demo__video reveal">
-        <video controls playsinline preload="metadata">
-          <source src="assets/video/lifeline-demo.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-        <figcaption>LifeLine corridor &amp; safety engine — recorded demonstration</figcaption>
-      </figure>
     </div>
   </section>
 

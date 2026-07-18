@@ -247,16 +247,35 @@ body {
 @media (max-width: 900px) { .flow { grid-template-columns: 1fr 1fr; } .flow__step:nth-child(2)::after { display: none; } }
 @media (max-width: 480px) { .flow { grid-template-columns: 1fr; } .flow__step::after { display: none; } }
 
-/* ---------- Demo ---------- */
-.demo { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(32px, 5vw, 64px); align-items: center; }
-.ticklist { list-style: none; margin: 24px 0 30px; display: grid; gap: 12px; }
-.ticklist li { position: relative; padding-left: 30px; color: var(--paper-mut); font-size: .98rem; }
-.ticklist li::before { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 16px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(36,209,126,.18); }
-.ticklist li::after { content: ""; position: absolute; left: 5px; top: 10px; width: 3px; height: 7px; border: solid #04160D; border-width: 0 2px 2px 0; transform: rotate(45deg); }
-.demo__video { border-radius: var(--r); overflow: hidden; border: 1px solid #DCE4EE; box-shadow: 0 30px 60px -30px rgba(20,40,70,.5); background: #000; }
-.demo__video video { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
-.demo__video figcaption { padding: 12px 16px; font-family: var(--mono); font-size: .72rem; color: var(--paper-mut); background: var(--paper-2); text-align: center; text-transform: uppercase; letter-spacing: .05em; }
-@media (max-width: 820px) { .demo { grid-template-columns: 1fr; } }
+/* ---------- Schematic map ---------- */
+.geomap { margin: 0 0 40px; background: linear-gradient(160deg, #0b1017, #0c1119); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; overflow: hidden; }
+.geomap svg { width: 100%; height: auto; display: block; }
+.geomap figcaption { margin-top: 14px; text-align: center; font-size: .86rem; color: var(--muted); max-width: 720px; margin-inline: auto; }
+.gm-sea-label { fill: #4a7d92; font-family: var(--mono); font-size: 13px; letter-spacing: .18em; }
+.gm-zone { fill: var(--green); font-family: var(--mono); font-size: 13.5px; letter-spacing: .12em; font-weight: 600; }
+.gm-zone--sub { fill: #6f9c86; font-size: 11px; letter-spacing: .04em; text-transform: none; }
+.gm-roads path { fill: none; stroke: #33445a; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.gm-flow path { fill: none; stroke: var(--green); stroke-opacity: .55; stroke-width: 2; stroke-dasharray: 3 7; stroke-linecap: round; }
+.gm-road-label text { fill: #8494a8; font-family: var(--mono); font-size: 12.5px; letter-spacing: .06em; }
+.gm-ed-box { fill: #0c1119; stroke: var(--green); stroke-width: 2; }
+.gm-ed-cross { stroke: var(--green); stroke-width: 2.4; stroke-linecap: round; }
+.gm-ring { fill: none; stroke: var(--red); stroke-opacity: .5; stroke-width: 1.5; transform-box: fill-box; transform-origin: center; animation: gm-pulse 2.6s ease-out infinite; }
+.gm-dot { fill: var(--red); }
+.gm-num { fill: #fff; font-family: var(--sans); font-weight: 700; font-size: 13px; text-anchor: middle; }
+.gm-legend text { fill: var(--muted); font-family: var(--sans); font-size: 13px; }
+.gm-legend .gm-dot { fill: var(--red); }
+.gm-legend-road { stroke: #33445a; stroke-width: 6; stroke-linecap: round; }
+.gm-legend-flow { stroke: var(--green); stroke-opacity: .6; stroke-width: 2; stroke-dasharray: 3 5; }
+.gm-spot g:nth-child(2) .gm-ring { animation-delay: .3s; }
+.gm-spot g:nth-child(3) .gm-ring { animation-delay: .6s; }
+.gm-spot g:nth-child(4) .gm-ring { animation-delay: .9s; }
+.gm-spot g:nth-child(5) .gm-ring { animation-delay: 1.2s; }
+.gm-spot g:nth-child(6) .gm-ring { animation-delay: 1.5s; }
+.gm-spot g:nth-child(7) .gm-ring { animation-delay: 1.8s; }
+.gm-spot g:nth-child(8) .gm-ring { animation-delay: 2.1s; }
+@keyframes gm-pulse { 0% { transform: scale(1); stroke-opacity: .6; } 70% { transform: scale(1.9); stroke-opacity: 0; } 100% { transform: scale(1.9); stroke-opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .gm-ring { animation: none; } }
+@media (max-width: 620px) { .geomap { padding: 12px; } .gm-road-label text, .gm-legend text { font-size: 15px; } }
 
 /* ---------- Safety fail-table ---------- */
 .failtable { border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
