@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LifeLine — Automated Green Corridors for Emergency Medical Response · Chennai</title>
+  <meta name="description" content="A bounded, reversible, self-measuring pilot proposal: automated green corridors that let Chennai's 108 ambulances clear signalised junctions on a verified emergency — fail-to-red by construction, kill switch with GCTP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="LifeLine home">
+      <span class="nav__pulse" aria-hidden="true">
+        <svg viewBox="0 0 64 24" preserveAspectRatio="none"><polyline points="0,12 14,12 20,12 24,4 30,20 36,8 40,12 64,12" /></svg>
+      </span>
+      <span class="nav__word">LifeLine</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#summary">The case</a>
+      <a href="#problem">The gap</a>
+      <a href="#platform">The platform</a>
+      <a href="#safety">Safety</a>
+      <a href="#pilot">The pilot</a>
+    </nav>
+    <a href="#pilot" class="btn btn--ghost nav__cta">Request demonstration</a>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__inner">
+      <p class="eyebrow reveal">Proposal for pilot authorisation · Chennai · v1.0 · July 2026</p>
+      <h1 class="hero__title reveal">
+        When seconds are survival,<br />
+        <span class="grad">the signals should know.</span>
+      </h1>
+      <p class="hero__lede reveal">
+        <strong>LifeLine</strong> gives Chennai's 108 ambulances an automated green corridor — signals on the
+        computed route clear seconds before arrival and release the moment the ambulance passes. It fails to red
+        by construction, keeps the city's kill switch in the control room, and measures the one half of the journey
+        no agency counts today.
+      </p>
+      <div class="hero__cta reveal">
+        <a href="#pilot" class="btn btn--primary">See the ask</a>
+        <a href="#demo" class="btn btn--ghost">Watch the demonstration</a>
+      </div>
+
+      <dl class="hero__stats reveal">
+        <div><dt data-count="469" data-suffix="">0</dt><dd>road deaths in Chennai, 2025</dd></div>
+        <div><dt data-count="230" data-prefix="≈" data-suffix="+">0</dt><dd>preventable a year, roads alone</dd></div>
+        <div><dt>14.6<span class="unit">km/h</span></dt><dd>average city traffic speed</dd></div>
+        <div><dt data-count="1" data-suffix="">0</dt><dd>pilot is the entire request</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero__prepared reveal">
+      <span class="prepared__label">Submitted for kind consideration to</span>
+      <span class="prepared__list">Commissioner of Police, Greater Chennai · Principal Secretary, Health &amp; Family Welfare · Commissioner, Greater Chennai Corporation</span>
+    </div>
+  </section>
+
+  <!-- ============ EXECUTIVE SUMMARY ============ -->
+  <section class="section" id="summary">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">Executive summary</span>
+        <h2 class="section__title">Five facts, one decision.</h2>
+        <p class="section__sub">Every figure is sourced on its card and in the Claims Register. Enforcement is already working — the untouched lever is the minutes <em>after</em> the crash.</p>
+      </header>
+
+      <div class="factgrid">
+        <article class="fact reveal">
+          <span class="fact__num">469</span>
+          <p class="fact__body">Road deaths in Chennai, 2025. The Law Commission holds <strong>≥50% preventable</strong> with timely care — <strong>≈230+ lives a year</strong> on the roads alone.</p>
+          <span class="fact__src">GCTP 2025 · Law Commission Rpt 201</span>
+        </article>
+        <article class="fact reveal">
+          <span class="fact__num">7.54<span class="fact__unit">min</span></span>
+          <p class="fact__body">108's average <strong>call-to-scene</strong> time in Chennai. The scene→hospital half of the journey has <strong>no published measurement</strong>.</p>
+          <span class="fact__src">EMRI GHS, Dec 2024</span>
+        </article>
+        <article class="fact reveal">
+          <span class="fact__num">14.6<span class="fact__unit">km/h</span></span>
+          <p class="fact__body">The speed of that unmeasured half — through <strong>60–90 s signals</strong> that cannot perceive an ambulance.</p>
+          <span class="fact__src">TomTom Traffic Index 2025</span>
+        </article>
+        <article class="fact reveal">
+          <span class="fact__num">15–50<span class="fact__unit">%</span></span>
+          <p class="fact__body">Published response-time reduction from signal preemption. Chennai proved corridors by hand in 2014: <strong>45→14 min</strong>.</p>
+          <span class="fact__src">US DOT ITS · Chennai Traffic Police 2014</span>
+        </article>
+        <article class="fact fact--accent reveal">
+          <span class="fact__num">1</span>
+          <p class="fact__body">The request: a live demonstration, then <strong>three junctions of the Government's choosing</strong> — metric fixed before switch-on, kill switch with GCTP.</p>
+          <span class="fact__src">LifeLine pilot design, 2026</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ THE GAP ============ -->
+  <section class="section section--band" id="problem">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">Where it falls short</span>
+        <h2 class="section__title">Half the journey is invisible.</h2>
+        <p class="section__sub">Chennai's EMS is engineered to a high standard — right up to the wheels. Every layer stops at the road.</p>
+      </header>
+
+      <div class="journey reveal">
+        <div class="journey__leg journey__leg--known">
+          <span class="journey__tag">Measured</span>
+          <span class="journey__val">7.54 min</span>
+          <span class="journey__label">Call → scene</span>
+          <p>Intake, dispatch and positioning are engineered and instrumented. Dispatch is <em>not</em> the bottleneck.</p>
+        </div>
+        <div class="journey__arrow" aria-hidden="true">
+          <svg viewBox="0 0 120 24"><path d="M0 12 H108 M100 5 L112 12 L100 19" /></svg>
+        </div>
+        <div class="journey__leg journey__leg--dark">
+          <span class="journey__tag journey__tag--warn">Unmeasured</span>
+          <span class="journey__val">? min</span>
+          <span class="journey__label">Scene → hospital</span>
+          <p>No agency counts the minutes lost at signals, or the deaths en route. This is the half LifeLine reclaims — and, for the first time, records.</p>
+        </div>
+      </div>
+
+      <div class="shortfalls">
+        <h3 class="shortfalls__title reveal">Five verified shortcomings — none of them an opinion.</h3>
+        <ol class="shortfalls__list">
+          <li class="reveal"><span class="shortfalls__n">1</span><div><strong>No signal can perceive an ambulance.</strong> Fixed 60–90 s cycles; the 165 adaptive junctions carry no emergency layer — Bengaluru needed a separate override.</div></li>
+          <li class="reveal"><span class="shortfalls__n">2</span><div><strong>Half the journey is unmeasured.</strong> Published response time covers call→scene only. Scene→hospital has no published metric.</div></li>
+          <li class="reveal"><span class="shortfalls__n">3</span><div><strong>Green corridors do not scale.</strong> Manual corridors need dozens of officers per run — reserved for organs, a few times a year.</div></li>
+          <li class="reveal"><span class="shortfalls__n">4</span><div><strong>The human cost is uncounted.</strong> 469 deaths; ≥50% preventable; only ~20% reach golden-hour care. No agency counts deaths en route.</div></li>
+          <li class="reveal"><span class="shortfalls__n">5</span><div><strong>Emergencies cross the worst corridors.</strong> The accident knot and the government-ED cluster sit on the very same routes.</div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GEOGRAPHY / BLACK SPOTS ============ -->
+  <section class="section" id="geography">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">The geography of emergency</span>
+        <h2 class="section__title">Where crashes concentrate — and where every trip must end — is one map.</h2>
+        <p class="section__sub">Greater Chennai Police, with IIT-Madras and the Highways Department, have identified <strong>104 accident black spots</strong>. The corridors below recur across official data and reporting — concentrated, not scattered.</p>
+      </header>
+
+      <div class="blackspots">
+        <article class="spot reveal"><span class="spot__rank">01</span><h3>Inner Ring Road — Koyambedu stretch</h3><p>The city's single deadliest documented location: a ~3.7 km section (Anna Nagar · Koyambedu · CMDA colony) accounted for roughly <strong>300 of ~1,000 road deaths over 18 months</strong>, where the IRR meets Poonamallee High Road by the CMBT terminus.</p></article>
+        <article class="spot reveal"><span class="spot__rank">02</span><h3>Anna Salai (Mount Road)</h3><p>Second-most accidents of any city road — roughly one injury every <strong>1.13 days</strong>. Together with the IRR it accounts for about <strong>14% of all city accidents</strong>.</p></article>
+        <article class="spot reveal"><span class="spot__rank">03</span><h3>Kathipara Junction, Guindy / Alandur</h3><p>The convergence of GST Road, Inner Ring Road, Anna Salai and Mount-Poonamallee Road — enormous merging volumes and a regular crash zone across the Guindy–St. Thomas Mount belt.</p></article>
+        <article class="spot reveal"><span class="spot__rank">04</span><h3>GST Road (NH-45/32)</h3><p>The Airport–Pallavaram–Chromepet–Tambaram–Perungalathur corridor draws heavy fatal-crash reporting; danger continues past city limits with recurrent pileups toward Maduranthakam.</p></article>
+        <article class="spot reveal"><span class="spot__rank">05</span><h3>OMR / Rajiv Gandhi Salai — the IT corridor</h3><p>Chronic speeding. The Sholinganallur–Thiruporur belt is especially lethal for pedestrians; after a speeding car killed five near Thiruporur, locals reported vehicles that don't slow even for people crossing.</p></article>
+        <article class="spot reveal"><span class="spot__rank">06</span><h3>Poonamallee High Road / EVR Periyar Salai</h3><p>The city's longest arterial and an NH-4 feeder through Kilpauk, Aminjikarai, Arumbakkam and Maduravoyal — a recurring feature of accident reporting.</p></article>
+        <article class="spot reveal"><span class="spot__rank">07</span><h3>Northern junctions — Madhavaram · Padi · Retteri</h3><p>The IRR's northern arm threads NH junctions toward Manali, dominated by container and lorry traffic to the port and Ennore — persistent two-wheeler death traps.</p></article>
+        <article class="spot reveal"><span class="spot__rank">08</span><h3>Velachery–Tambaram Road (Selaiyur)</h3><p>A narrow stretch with frequent accidents, including an MTC bus that ran over two women on a scooter near Selaiyur.</p></article>
+      </div>
+
+      <div class="patterns reveal">
+        <div class="pattern"><span class="pattern__stat">2-wheelers</span><p>are the dominant victims — <strong>3,725 rider deaths statewide in six months</strong>, over a fifth linked to riding without a helmet.</p></div>
+        <div class="pattern"><span class="pattern__stat">The edges, not the core</span><p>The deadliest spots cluster where highways enter the city and ring roads cross arterials — the congested core's slow traffic keeps crashes survivable.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ THE CLOCK ============ -->
+  <section class="section section--dark" id="clock">
+    <div class="wrap clock">
+      <div class="clock__copy reveal">
+        <span class="section__kicker">The clock</span>
+        <h2 class="section__title">Minutes are mortality.</h2>
+        <p class="section__sub">If a heart stops, survival falls with every minute before treatment begins. Three red lights at 60–90 s cycles is about 4½ minutes — enough to roughly halve the chance of living.</p>
+        <div class="clock__stats">
+          <div><span class="clock__big">−7–10%</span><span class="clock__lbl">survival per minute of delay</span></div>
+          <div><span class="clock__big">1.9×</span><span class="clock__lbl">odds of death when response exceeds 8 min <em>(Pons et al.)</em></span></div>
+        </div>
+        <p class="clock__src">Resuscitation literature (49→22% at 4 min) · Pons et al., EMS response-time meta-analysis</p>
+      </div>
+      <figure class="clock__chart reveal" aria-label="Cardiac-arrest survival probability falling with each minute of delay">
+        <div class="chart" id="survivalChart" role="img" aria-label="Line chart: out-of-hospital cardiac arrest survival probability declining from about 49 percent to 22 percent over four minutes"></div>
+        <figcaption>Out-of-hospital cardiac arrest · survival probability (%)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ PLATFORM ============ -->
+  <section class="section" id="platform">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">What LifeLine provides</span>
+        <h2 class="section__title">One platform, the entire emergency.</h2>
+        <p class="section__sub">Call intake to hospital handover — with the signals finally participating. The software runs today on real Chennai map data; the junction module is a working lamp prototype now, production boards in fabrication.</p>
+      </header>
+
+      <ol class="flow">
+        <li class="flow__step reveal">
+          <span class="flow__idx">1</span>
+          <h3>Call</h3>
+          <p>108-style console or public WhatsApp report; the incident is graded <strong>Code Red / Code Blue</strong> at intake.</p>
+        </li>
+        <li class="flow__step reveal">
+          <span class="flow__idx">2</span>
+          <h3>Dispatch</h3>
+          <p>Nearest free unit in one click. <strong>Nothing moves</strong> until the crew accepts on their tablet.</p>
+        </li>
+        <li class="flow__step reveal">
+          <span class="flow__idx">3</span>
+          <h3>Green wave</h3>
+          <p>Signals on the computed route clear seconds before arrival and release on pass — <strong>≤90 s hold, 4 s cross-traffic minimum protected</strong>.</p>
+        </li>
+        <li class="flow__step reveal">
+          <span class="flow__idx">4</span>
+          <h3>Hospital</h3>
+          <p>One tap — <em>patient onboard</em> — opens a fresh corridor to a verified emergency department.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ DEMO / VIDEO ============ -->
+  <section class="section section--band" id="demo">
+    <div class="wrap demo">
+      <div class="demo__copy reveal">
+        <span class="section__kicker">Seeing is the source</span>
+        <h2 class="section__title">Every behaviour is demonstrable, live.</h2>
+        <p class="section__sub">In a supervised session we run a real dispatch on Chennai map data, watch a lamp turn green for the corridor — then cut the network in front of you and watch it <strong>fail to red</strong>. No claim on this page needs to be taken on trust.</p>
+        <ul class="ticklist">
+          <li>Full software live — dispatch, safety engine, corridors, both consoles</li>
+          <li>Junction signal module — working lamp prototype today</li>
+          <li>~40 automated safety tests, 10 Hz independent watchdog</li>
+        </ul>
+        <a href="#pilot" class="btn btn--primary">Request a supervised demonstration</a>
+      </div>
+      <figure class="demo__video reveal">
+        <video controls playsinline preload="metadata">
+          <source src="assets/video/lifeline-demo.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>LifeLine corridor &amp; safety engine — recorded demonstration</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ SAFETY ============ -->
+  <section class="section section--dark" id="safety">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">Safety by construction</span>
+        <h2 class="section__title">It fails to red. Never green.</h2>
+        <p class="section__sub">The dangerous state is made <em>unreachable</em> — and each behaviour is test-enforced. In the demonstration we fail the system on purpose and you watch a real lamp go red.</p>
+      </header>
+
+      <div class="failtable reveal">
+        <div class="failtable__row failtable__row--head">
+          <span>Failure</span><span>System outcome</span><span>Mechanism</span>
+        </div>
+        <div class="failtable__row"><span>Network drops</span><span class="pill pill--red">Flashing red</span><span>Junction module fail-safes locally, on its own</span></div>
+        <div class="failtable__row"><span>Server crashes</span><span class="pill pill--red">Flashing red</span><span>Every grant expires in 1.5 s unless renewed</span></div>
+        <div class="failtable__row"><span>GPS falters</span><span class="pill pill--red">Corridor paused → red</span><span>No green is ever issued on guessed positions</span></div>
+        <div class="failtable__row"><span>Stale command arrives</span><span class="pill pill--amber">Ignored</span><span>Epoch fencing rejects out-of-date instructions</span></div>
+        <div class="failtable__row"><span>Request is forged</span><span class="pill pill--amber">Rejected</span><span>HMAC-authenticated link; authority is dispatch-tied</span></div>
+      </div>
+      <div class="safety__chips reveal">
+        <span class="chip">10 Hz independent watchdog</span>
+        <span class="chip">~40 automated safety tests</span>
+        <span class="chip">≤90 s max hold</span>
+        <span class="chip">4 s min cross-green</span>
+        <span class="chip">Kill switch with control room</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GOVERNANCE ============ -->
+  <section class="section" id="governance">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">Governance</span>
+        <h2 class="section__title">Your city keeps every key.</h2>
+        <p class="section__sub">Controls designed for public authority, not around it. Only a real, dispatched, verified emergency can ever request priority — authority belongs to the incident, never to a vehicle.</p>
+      </header>
+      <div class="govgrid">
+        <article class="gov reveal"><h3>Kill switch</h3><p>One press at the control room halts every corridor; all junctions revert to normal operation instantly.</p></article>
+        <article class="gov reveal"><h3>Tamper-evident audit log</h3><p>Every grant, release, route and override sealed and reviewable — creating, for the first time, a measured record of scene→hospital minutes.</p></article>
+        <article class="gov reveal"><h3>Standalone &amp; removable</h3><p>The module attaches at the junction; no existing system is modified; hardware is removable the day you ask.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EFFECT ============ -->
+  <section class="section section--band" id="effect">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">The effect is measured, not promised</span>
+        <h2 class="section__title">Independent results, wherever preemption operates.</h2>
+        <p class="section__sub">Each projection below is labelled, derived, and falsifiable against the pilot's own audit log.</p>
+      </header>
+      <div class="effectgrid">
+        <article class="effect reveal"><span class="effect__badge">Projection · audit-verified</span><span class="effect__big">11,000+</span><span class="effect__unit">patient-minutes / month</span><p>= 2 min saved per run × ≈5,500 monthly Chennai emergencies. Conservative against the 15–50% evidence range.</p></article>
+        <article class="effect reveal"><span class="effect__badge effect__badge--pub">Published · resuscitation</span><span class="effect__big">+7–10%</span><span class="effect__unit">survival per minute reclaimed</span><p>Cardiac-arrest survival improves with each minute the corridor gives back to the patient.</p></article>
+        <article class="effect reveal"><span class="effect__badge effect__badge--new">New capability</span><span class="effect__big">Leg-2</span><span class="effect__unit">first-ever dataset</span><p>The audit log measures scene→hospital minutes — the number no agency records today.</p></article>
+        <article class="effect reveal"><span class="effect__badge">Arithmetic · fleet</span><span class="effect__big">₹0</span><span class="effect__unit">in new fleet</span><p>Existing ambulances complete more runs; capacity unlocked from vehicles already paid for.</p></article>
+      </div>
+      <p class="effect__note reveal">Benchmarks: US DOT ITS evaluations (15–50% faster response; ~70% fewer EV junction crashes) · EMTRAC deployments · Chennai's own 2014 manual proof, 45→14 min over 12 km.</p>
+    </div>
+  </section>
+
+  <!-- ============ HOSPITAL NETWORK ============ -->
+  <section class="section" id="network">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">The destination network</span>
+        <h2 class="section__title">Where every 108 trip is meant to end.</h2>
+        <p class="section__sub">By protocol, 108 delivers to government emergency departments — all free, all served by 108 ambulances. Since Dec 2021 the <strong>Innuyir Kaappom / NK-48</strong> scheme adds 721 empanelled hospitals (248 government, 473 private) providing the first 48 hours free along accident-prone roads.</p>
+      </header>
+
+      <div class="netcols">
+        <div class="netcol reveal">
+          <h3 class="netcol__title"><span class="dot dot--red"></span>Apex trauma &amp; 24×7 emergency</h3>
+          <ul class="hlist">
+            <li><strong>Rajiv Gandhi GGH (MMC)</strong>, Park Town — the city's apex trauma destination, 2,700+ beds, first government hospital with a full TAEI-standard ED. Opposite Chennai Central.</li>
+            <li><strong>Government Stanley MCH</strong>, Royapuram — tertiary anchor for North Chennai, ~1,300 beds, 50+ specialties.</li>
+            <li><strong>Government Kilpauk MCH</strong>, Kilpauk — full TAEI ED, Level II trauma centre; zero-delay ward takes 40–50 cases a day.</li>
+            <li><strong>Government Royapettah Hospital</strong> — second in the state with a full TAEI ED; south-central cover (Mylapore / Triplicane / Teynampet).</li>
+            <li><strong>TN Govt. Multi Super Speciality (Omandurar)</strong>, Anna Salai — 24×7 casualty with neuro / cardiac / ortho on site, on the Anna Salai–Kathipara corridor.</li>
+          </ul>
+        </div>
+        <div class="netcol reveal">
+          <h3 class="netcol__title"><span class="dot dot--amber"></span>Casualty &amp; stabilisation</h3>
+          <ul class="hlist hlist--tight">
+            <li>Govt. Peripheral Hospital, <strong>Anna Nagar</strong> (KMC-attached, trauma services)</li>
+            <li>Govt. Peripheral Hospital, <strong>K.K. Nagar</strong> (west cover)</li>
+            <li>Govt. Peripheral Hospital, <strong>Tondiarpet</strong> (North Chennai)</li>
+            <li>Govt. Peripheral Hospital, <strong>Periyar Nagar</strong> (northwest)</li>
+            <li>Govt. Peripheral Hospital, <strong>Saidapet</strong> (Guindy side)</li>
+            <li>Govt. Hospital, <strong>Chromepet</strong> — receiving hospital for the GST Road / Velachery–Tambaram corridor</li>
+          </ul>
+          <h3 class="netcol__title netcol__title--sub"><span class="dot dot--green"></span>Specialty &amp; highway</h3>
+          <ul class="hlist hlist--tight">
+            <li><strong>Institute of Child Health</strong>, Egmore — paediatric emergencies</li>
+            <li><strong>Kasturba Gandhi Hospital</strong>, Triplicane — obstetric; original 108 ERC</li>
+            <li><strong>Chengalpattu GMCH</strong> — default receiver for GST Road / Chennai–Trichy crashes beyond Tambaram</li>
+          </ul>
+        </div>
+      </div>
+      <p class="net__note reveal">These EDs are the backbone of a larger system: Tamil Nadu runs <strong>110 TAEI accident-and-emergency centres</strong> across medical colleges, district and sub-district hospitals along highways. LifeLine consumes the dispatch event and delivers to this same cluster — zero change to EMRI's pipeline.</p>
+    </div>
+  </section>
+
+  <!-- ============ THE PILOT / ASK ============ -->
+  <section class="section section--dark section--pilot" id="pilot">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">The recommended decision</span>
+        <h2 class="section__title">A pilot that verifies itself.</h2>
+        <p class="section__sub">We are not asking the Government to believe — we are asking it to measure. LifeLine proposes no locations.</p>
+      </header>
+
+      <div class="asks">
+        <article class="ask reveal">
+          <span class="ask__n">1</span>
+          <h3>Grant a supervised live demonstration</h3>
+          <p>≈60 minutes. Officials witness the corridor, the audit log, and a deliberate fail-to-red.</p>
+        </article>
+        <article class="ask reveal">
+          <span class="ask__n">2</span>
+          <h3>Nominate three signalised junctions</h3>
+          <p>Sites entirely of the Government's choosing. Our only recommendation: pick junctions with frequent 108 traffic, so the effect becomes measurable quickly. We supply route-frequency analysis on request.</p>
+        </article>
+        <article class="ask reveal">
+          <span class="ask__n">3</span>
+          <h3>Approve a time-bound pilot</h3>
+          <p>Success metric fixed <em>before</em> switch-on: minutes saved per Code Red vs an instrumented baseline, read from the tamper-evident audit log. Kill switch with GCTP throughout; hardware removable at the pilot's end.</p>
+        </article>
+      </div>
+
+      <div class="closer reveal">
+        <p class="closer__line">Today, 108 plans <em>around</em> traffic.</p>
+        <p class="closer__line closer__line--hero">With LifeLine, traffic yields to 108.</p>
+        <a href="mailto:sec.md@flosil.com?subject=LifeLine%20—%20Request%20for%20supervised%20demonstration" class="btn btn--primary btn--lg">Arrange the demonstration</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLAIMS / SOURCES ============ -->
+  <section class="section" id="claims">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <span class="section__kicker">Verification annexure</span>
+        <h2 class="section__title">Every material claim has an address.</h2>
+        <p class="section__sub">Contradiction has somewhere to land. Status key — <strong>Published</strong>: independent, citable · <strong>Derived</strong>: arithmetic shown from published inputs · <strong>Demonstrable</strong>: verified by watching the system · <strong>To refresh</strong>: latest public figure, update requested.</p>
+      </header>
+
+      <div class="claims reveal">
+        <table class="claims__table">
+          <thead><tr><th>#</th><th>Claim</th><th>Source</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>C1</td><td>Chennai avg speed 14.6 km/h; 132 h lost per commuter</td><td>TomTom Traffic Index 2025</td><td><span class="tag tag--pub">Published</span></td></tr>
+            <tr><td>C2</td><td>108 response 7.54 min Chennai; SMS tracking &amp; auto-dispatch pilot</td><td>EMRI GHS (eHealth/ELETS), Dec 2024</td><td><span class="tag tag--pub">Published</span></td></tr>
+            <tr><td>C3</td><td>Fleet 1,353 (205 ALS, 65 neonatal); ~12,500 calls/day; 293 vans, ₹102.28 cr</td><td>TN Health Minister (DT Next), Apr 2023</td><td><span class="tag tag--pub">Published</span></td></tr>
+            <tr><td>C4</td><td>469 Chennai road deaths 2025 (519 in 2024, −10%); 2,016 accidents H1-25, top district</td><td>GCTP · Govt. of TN, 2025</td><td><span class="tag tag--pub">Published</span></td></tr>
+            <tr><td>C6</td><td>≥50% of road deaths preventable with timely care</td><td>Law Commission Rpt 201; MoRTH 2025 guidelines</td><td><span class="tag tag--pub">Published</span></td></tr>
+            <tr><td>C7</td><td>Cardiac survival −7–10%/min; &gt;8 min ≈1.9× death odds; ~20% reach golden-hour care</td><td>Resuscitation literature; Pons et al.</td><td><span class="tag tag--pub">Published</span></td></tr>
+            <tr><td>C8</td><td>Golden hour = Article 21 obligation; delay itself a violation</td><td>Supreme Court, S. Rajaseekaran (HHR Journal, 2025)</td><td><span class="tag tag--pub">Published</span></td></tr>
+            <tr><td>C9</td><td>Manual corridor 45→14 min over 12 km; India's first corridor, Chennai 2008</td><td>Chennai Traffic Police via Governance Now / Better India</td><td><span class="tag tag--pub">Published</span></td></tr>
+            <tr><td>C10</td><td>Preemption 15–50% faster; ~70% fewer EV junction crashes</td><td>US DOT ITS evaluations; EMTRAC</td><td><span class="tag tag--pub">Published</span></td></tr>
+            <tr><td>C11</td><td>≈230+ preventable deaths/yr in Chennai (469 × ≥50%)</td><td>Derived: C4 × C6</td><td><span class="tag tag--der">Derived</span></td></tr>
+            <tr><td>C12</td><td>Fails-to-red; 1.5 s grant expiry; ≤90 s hold; 4 s min cross-green; 10 Hz watchdog; HMAC; kill switch</td><td>LifeLine architecture &amp; test suite, 2026</td><td><span class="tag tag--demo">Demonstrable</span></td></tr>
+            <tr><td>C14</td><td>IRR &amp; Anna Salai most accident-prone; corridors knot at Kathipara; 104 black spots</td><td>GCTP via Times of India; NHAI programme</td><td><span class="tag tag--ref">Refresh pending</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <div class="foot__brand">
+        <span class="nav__pulse" aria-hidden="true">
+          <svg viewBox="0 0 64 24" preserveAspectRatio="none"><polyline points="0,12 14,12 20,12 24,4 30,20 36,8 40,12 64,12" /></svg>
+        </span>
+        <div>
+          <strong>LifeLine</strong>
+          <p>Automated Green Corridors for Emergency Medical Response · Chennai</p>
+        </div>
+      </div>
+      <p class="foot__meta">Proposal v1.0 · July 2026 · companion evidence dossier, graphical briefs and live demonstration available on request. Every figure sourced in the Claims Verification Register. The demonstration is ready when you are.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
